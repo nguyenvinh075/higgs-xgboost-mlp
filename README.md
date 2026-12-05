@@ -53,7 +53,5 @@ Nếu xem mã để giải thích một con số, lần từ `results.csv` đế
 | `ket_qua/auc.png` và `ket_qua/fit_seconds.png` | Biểu đồ theo số dòng train |
 | `ket_qua/run_info.txt` | Cấu hình chạy, kích thước tập dữ liệu và phiên bản thư viện |
 | `bai_nop_nhom4/Bao_cao_HIGGS_Nhom_4.docx` | Báo cáo nhóm về phương pháp, kết quả và giới hạn của thí nghiệm |
-| `bai_nop_nhom4/Thuyet_trinh_HIGGS_Nhom_4.pptx` | 16 slide, tên người nói ở chân slide, lời thoại trong Notes |
-| `bai_nop_nhom4/Kich_ban_thuyet_trinh_4_nguoi.md` | Lời thoại theo slide, phần cần đọc và câu hỏi ôn tập của từng người |
 
 Q1 so sánh hai mô hình tại cùng kích thước và cùng 28 cột. Đọc mức tăng AUC từ mốc đầu đến mốc cuối, khoảng cách ở từng mốc và chi phí thời gian. Q2 đọc `AUC(28) − AUC(21)` theo mô hình và theo cỡ mẫu. Ba seed thể hiện biến thiên giữa các lượt chạy trong cùng giao thức. Các split validation và test được giữ cố định.
