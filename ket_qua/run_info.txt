@@ -1,0 +1,9 @@
+Arguments: Namespace(command='run', data=WindowsPath('data/uci/higgs_thi_nghiem.npz'), out=WindowsPath('ket_qua'), sizes=[10000, 100000, 300000], seeds=[17, 29, 43], models=['xgboost', 'mlp'], threads=4, epochs=20, mlp_device='cpu')
+Validation rows: 30000
+Test rows: 100000
+Platform: Windows-10-10.0.26300-SP0
+Processor: Intel64 Family 6 Model 165 Stepping 2, GenuineIntel
+Python: 3.11.5
+NumPy: 2.1.2
+XGBoost: 3.0.1
+PyTorch: 2.7.0+cpu
