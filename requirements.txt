@@ -1,0 +1,6 @@
+numpy==2.1.2
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.9.2
+xgboost==3.0.1
+torch==2.7.0
